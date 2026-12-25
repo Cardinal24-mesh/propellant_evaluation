@@ -75,6 +75,6 @@ Comparing propellants, studying how performance depends on pressure and expansio
 
 ## License and citation
 
-License: [choose, e.g. CC BY 4.0 for the data, MIT for the code].
+License: MIT LICENSE
 
 Please cite NASA CEA: S. Gordon and B. J. McBride, *Computer Program for Calculation of Complex Chemical Equilibrium Compositions and Applications*, NASA RP-1311, and the rocketcea package.
