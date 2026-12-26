@@ -73,10 +73,7 @@ All results are simulated, ideal-equilibrium, vacuum-performance numbers. They a
 1. Run the Project 2 notebook to produce `propellant_sweep.csv`, or use the copy in `project2_explorer/data/`.
 2. Run `notebooks/project3_fuel_comparison.ipynb`.
 
-Outputs: `fuel_ranking.csv`, `sensitivity_pc_eps.csv`, `sensitivity_mr.csv` and the two figures.
-
 ## References
 
 - S. Gordon and B. J. McBride, NASA RP-1311 (NASA CEA), and the rocketcea package
 - G. P. Sutton and O. Biblarz, *Rocket Propulsion Elements*
-- [density sources]
