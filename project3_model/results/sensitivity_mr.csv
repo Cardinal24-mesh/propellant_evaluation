@@ -1,0 +1,5 @@
+propellants,MR_opt,Isp_loss_pct_at_90pct_MR,Isp_loss_pct_at_110pct_MR
+LOX/CH4,3.39,0.688,0.543
+LOX/Ethanol,1.884,0.684,0.733
+LOX/H2,4.842,0.075,0.173
+LOX/RP-1,2.726,0.707,0.488

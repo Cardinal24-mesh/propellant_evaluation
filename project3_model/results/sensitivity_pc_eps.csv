@@ -1,0 +1,5 @@
+propellants,elasticity_Pc,elasticity_eps,Isp_gain_Pc_10_to_300bar_s,Isp_gain_eps_4_to_150_s
+LOX/CH4,0.0052,0.0637,6.4888,82.3464
+LOX/Ethanol,0.0057,0.0662,6.7134,80.1649
+LOX/H2,0.0009,0.0495,1.3995,80.1884
+LOX/RP-1,0.0064,0.0648,7.7493,81.2731

@@ -1,0 +1,5 @@
+propellants,MR_at_peak_Isp,peak_Isp_s,density_impulse_at_peak_Isp,MR_at_peak_DI,peak_density_impulse,Isp_at_peak_DI_s,bulk_density_kg_m3,c_star_m_s,Tc_K,rank_by_Isp,rank_by_DI
+LOX/CH4,3.39,368.514,302.902,4.021,308.309,361.899,821.956,1840.67,3549.614,2,3
+LOX/Ethanol,1.884,346.085,341.984,1.958,342.714,345.666,988.151,1715.989,3449.974,4,2
+LOX/H2,4.842,455.057,145.049,8.0,184.514,432.5,318.749,2380.818,3240.168,1,4
+LOX/RP-1,2.726,358.162,368.276,2.895,369.212,357.538,1028.239,1785.19,3696.029,3,1
